@@ -27,16 +27,8 @@
 </div>
 
 ---
-
-## 📊 GitHub Analytics
-
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Isen-Osman&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=Isen-Osman&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Isen-Osman&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
 ---
