@@ -12,9 +12,11 @@
 
 - 🚀 Junior Software Engineer focused on building **practical, reliable, and user-friendly applications**
 - 🧩 Enjoy working across **backend and frontend** to solve real-world problems
+- ⚙️ Interested in **Backend Development, Full Stack Development, and DevOps**
+- 📊 Also interested in **Data Analytics and Quality Assurance (QA)**
 - 🌱 Continuously learning new tools, technologies, and best practices
 - 💡 Interested in clean code, scalable systems, and meaningful product experiences
-- 🎯 Goal: grow into a strong engineer who delivers impact through thoughtful software
+- 🎯 Goal: grow into a versatile engineer who delivers impact through thoughtful software
 
 <br clear="right"/>
 
